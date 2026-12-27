@@ -18,7 +18,7 @@ header {
   text-align: center;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url(/Photos/home.jpg);
+    url(./Photos/home.jpg);
   background-position: center center;
   background-size: cover;
   color: white;
